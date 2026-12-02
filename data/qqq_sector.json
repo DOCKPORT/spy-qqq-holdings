@@ -1,62 +1,62 @@
 {
   "ticker": "QQQ",
   "name": "Invesco QQQ Trust",
-  "holdingsAsOf": "2026-06-30",
+  "holdingsAsOf": "2026-09-30",
   "source": "sec_nport",
   "sectorCoveragePct": 100.0,
   "noSectorPct": 0.0,
-  "weightSumPct": 99.927,
+  "weightSumPct": 99.8481,
   "sectors": [
     {
       "key": "technology",
       "label": "Technology",
-      "weightPct": 60.4839
+      "weightPct": 59.8027
     },
     {
       "key": "communication_services",
       "label": "Communication services",
-      "weightPct": 12.7694
+      "weightPct": 15.0222
     },
     {
       "key": "consumer_discretionary",
       "label": "Consumer discretionary",
-      "weightPct": 10.6532
+      "weightPct": 10.0345
     },
     {
       "key": "consumer_staples",
       "label": "Consumer staples",
-      "weightPct": 6.2283
+      "weightPct": 5.5376
     },
     {
       "key": "health_care",
       "label": "Health care",
-      "weightPct": 3.5528
+      "weightPct": 3.7752
     },
     {
       "key": "industrials",
       "label": "Industrials",
-      "weightPct": 3.4479
+      "weightPct": 3.1222
     },
     {
       "key": "utilities",
       "label": "Utilities",
-      "weightPct": 1.1346
+      "weightPct": 1.0059
     },
     {
       "key": "materials",
       "label": "Materials",
-      "weightPct": 1.0392
+      "weightPct": 0.916
     },
     {
       "key": "energy",
       "label": "Energy",
-      "weightPct": 0.4527
+      "weightPct": 0.4437
     },
     {
       "key": "financials",
       "label": "Financials",
-      "weightPct": 0.165
+      "weightPct": 0.1881
     }
   ],
-  "generatedAt": "2026-11-28T14:55:30Z"
+  "generatedAt": "2026-12-02T00:56:35Z"
 }
