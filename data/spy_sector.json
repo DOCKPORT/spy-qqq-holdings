@@ -1,67 +1,67 @@
 {
   "ticker": "SPY",
   "name": "SPDR S&P 500 ETF Trust",
-  "holdingsAsOf": "2026-12-22",
+  "holdingsAsOf": "2026-12-23",
   "source": "issuer",
   "sectorCoveragePct": 100.0,
   "noSectorPct": 0.0,
-  "weightSumPct": 100.0118,
+  "weightSumPct": 100.0075,
   "sectors": [
     {
       "key": "technology",
       "label": "Technology",
-      "weightPct": 35.1259
+      "weightPct": 35.3074
     },
     {
       "key": "financials",
       "label": "Financials",
-      "weightPct": 12.3057
+      "weightPct": 12.2668
     },
     {
       "key": "health_care",
       "label": "Health care",
-      "weightPct": 10.267
+      "weightPct": 10.2527
     },
     {
       "key": "consumer_discretionary",
       "label": "Consumer discretionary",
-      "weightPct": 9.8345
+      "weightPct": 9.7814
     },
     {
       "key": "communication_services",
       "label": "Communication services",
-      "weightPct": 9.6384
+      "weightPct": 9.5698
     },
     {
       "key": "industrials",
       "label": "Industrials",
-      "weightPct": 8.3674
+      "weightPct": 8.4072
     },
     {
       "key": "consumer_staples",
       "label": "Consumer staples",
-      "weightPct": 5.1163
+      "weightPct": 5.0928
     },
     {
       "key": "energy",
       "label": "Energy",
-      "weightPct": 3.6196
+      "weightPct": 3.5957
     },
     {
       "key": "utilities",
       "label": "Utilities",
-      "weightPct": 2.1428
+      "weightPct": 2.1366
     },
     {
       "key": "real_estate",
       "label": "Real estate",
-      "weightPct": 1.9201
+      "weightPct": 1.9221
     },
     {
       "key": "materials",
       "label": "Materials",
-      "weightPct": 1.6741
+      "weightPct": 1.675
     }
   ],
-  "generatedAt": "2026-12-24T13:05:56Z"
+  "generatedAt": "2026-12-25T12:56:45Z"
 }
